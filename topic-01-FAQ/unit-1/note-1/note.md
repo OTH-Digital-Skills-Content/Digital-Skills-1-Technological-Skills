@@ -51,6 +51,31 @@ Es dürfen nur maximal 2 Codespaces gleichzeitig aktiv sein. Die Codespaces stop
 
 Damit Codespaces funktioniert, belassen Sie die Standardeinstellungen Ihres Browsers bzgl. Sicherheit bitte bei und verschärfen diese nicht (wenn Sie nicht wissen, was dies bedeutet, haben Sie aller Wahrscheinlichkeit nach kein Problem mit Codespaces).
 
+
+## Codespaces Limit kostenfreie Nutzung
+GitHub stellt Ihnen ein kostenloses monatliches Nutzungskontingent für Codespaces (das in den meisten Fällen ausreicht) wie folgt zur Verfügung:
+
+* 15GB Speicher (d.h. ca. 7 gleichzeitig erstellte Codespaces bei 2GB pro Codespace)
+* 60h "Rechenzeit" (d.h. 60h Arbeiten in den laufenden Codespaces)
+
+Sobald eines der beiden Kontingente erschöpft ist, können Sie Codespaces für den aktuellen Monat nicht mehr nutzen.
+
+**Was Sie tun können, bevor das Kontingent erschöpft ist:**
+Bitte löschen Sie unter dem folgenden Link alle nicht benötigten Codespaces (um Speicher zu sparen - Die Codespaces löschen sich auch selbst nach 30 Tagen Inaktivität) und stoppen laufende Codespaces (um Rechenzeit zu sparen - Die Codespaces stoppen sich auch selbst nach 30min Inaktivität):
+https://github.com/codespaces
+
+Klicken Sie dort auf die drei Punkte neben dem Codespace und dann auf "Stop Codespace" (Rechenzeit) oder "Delete" (Speicher):
+
+![github_codespaces](img/github_codespaces.png)
+
+Wenn Sie vorher submitted haben, geht ihr Code auch nicht verloren. Sie können Ihren Code jederzeit wieder über den Link aus dem Lab (mit dem Sie die Aufgabenstellung akzeptiert haben) einsehen!
+
+**Was Sie tun können, um sofort weiterarbeiten können:**
+Treten Sie dem kostenlosen Github Education Programm als Student bei, um pro Monat 30h mehr Rechenzeit und 5GB mehr Speicher zu erhalten:
+https://github.com/education/students
+
+Alle weiteren Fragen beantworten wir gerne in den Übungen!
+
 ## Wie oft kann ich submitten?
 
 Sie können beliebig oft submitten, es wird jeweils die neueste Version des Codes "hochgeladen". Der letzte ```submit``` vor der Deadline ist Ihre Abgabe.
