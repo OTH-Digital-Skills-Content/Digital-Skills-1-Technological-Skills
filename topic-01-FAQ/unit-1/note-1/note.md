@@ -72,7 +72,7 @@ Wenn Sie vorher submitted haben, geht ihr Code auch nicht verloren. Sie können 
 
 **Was Sie tun können, um sofort weiterarbeiten können:**
 Treten Sie dem kostenlosen Github Education Programm als Student bei, um pro Monat 30h mehr Rechenzeit und 5GB mehr Speicher zu erhalten:
-https://github.com/education/students
+[https://github.com/education/students](https://github.com/education/students)
 
 Alle weiteren Fragen beantworten wir gerne in den Übungen!
 
