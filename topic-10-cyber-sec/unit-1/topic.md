@@ -1,1 +1,1 @@
-Challenge - Cyber Security - Vorbereitung
+Challenge - Cyber Security
